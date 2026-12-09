@@ -1,0 +1,7 @@
+,Group,N,Mean,Std,Min,25%,50%,75%,Max
+Min ACH,Classrooms,73,9.81,3.68,3.0,7.3,9.2,11.9,18.9
+Max ACH,Classrooms,73,22.31,10.77,4.0,13.0,18.3,34.0,40.2
+Average ACH,Classrooms,73,14.9,5.82,3.54,10.17,14.12,18.96,28.74
+Min ACH,Other rooms,33,6.92,3.55,1.8,5.0,6.1,8.6,16.8
+Max ACH,Other rooms,33,17.76,11.65,2.5,9.3,12.5,28.3,41.0
+Average ACH,Other rooms,33,11.04,5.87,2.14,6.32,9.4,13.92,25.14
