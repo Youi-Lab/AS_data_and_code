@@ -1,0 +1,7 @@
+Group,Category,N,Count,Percent
+Classrooms,poor,73,0,0.0
+Classrooms,acceptable,73,4,5.48
+Classrooms,excellent,73,69,94.52
+Other rooms,poor,33,0,0.0
+Other rooms,acceptable,33,12,36.36
+Other rooms,excellent,33,21,63.64
